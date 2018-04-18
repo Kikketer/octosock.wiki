@@ -4,4 +4,4 @@ Conclave parts:
 Live interactions, turn based, choose your own adventure, in the browser
 
 Descent parts:
-High strategy, structured turns, difficult AI
+High strategy, structured turns, difficult AI, actual dice rolling
