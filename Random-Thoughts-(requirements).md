@@ -1,0 +1,1 @@
+Basically we want the good parts of Conclave with the good parts of Descent:
